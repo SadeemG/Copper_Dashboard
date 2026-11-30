@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T18:15:33+00:00",
+  "generated_at": "2026-11-30T19:19:54+00:00",
   "review_required": true,
   "curated_candidates": [
     {
@@ -11,7 +11,34 @@
         "Kamoa",
         "Kakula"
       ],
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
+      "retrieved_at": "2026-11-30T19:19:54+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 1,
+      "status": "source-changed",
+      "title": "New content detected: Rio Tinto",
+      "url": "https://www.riotinto.com/news/releases",
+      "keyword_hits": [
+        "Oyu Tolgoi",
+        "Kennecott",
+        "copper",
+        "production"
+      ],
+      "retrieved_at": "2026-11-30T19:19:54+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 1,
+      "status": "source-changed",
+      "title": "New content detected: Codelco",
+      "url": "https://www.codelco.com/en/prensa",
+      "keyword_hits": [
+        "El Teniente",
+        "copper",
+        "production"
+      ],
+      "retrieved_at": "2026-11-30T19:19:54+00:00",
       "reviewed": false
     },
     {
@@ -24,7 +51,7 @@
         "Candelaria",
         "copper"
       ],
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
+      "retrieved_at": "2026-11-30T19:19:54+00:00",
       "reviewed": false
     },
     {
@@ -37,563 +64,15 @@
         "Chile",
         "mercado"
       ],
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
+      "retrieved_at": "2026-11-30T19:19:54+00:00",
       "reviewed": false
     }
   ],
-  "wide_web_candidates": [
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "유재석  핑계고  시상식에  음주운전  고경표가 후보 ?… 제작진  충분히 검토 못했다  사과",
-      "url": "https://www.heraldk.com/article/2026112218150839469",
-      "domain": "heraldk.com",
-      "published": "20261123T033000Z",
-      "language": "Korean",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "守护新就业群体 ， 首个中央文件来了 （ 锐财经 ） ",
-      "url": "http://sc.people.com.cn/n2/2026/0506/c345167-41571883.html",
-      "domain": "sc.people.com.cn",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "潇湘实验室在长沙经开区揭牌",
-      "url": "https://hunan.ifeng.com/c/8yFoptFrpwz",
-      "domain": "hunan.ifeng.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "BJP hits back at Gaurav Gogoi , accuses Congress of political frustration",
-      "url": "https://www.sentinelassam.com/cities/guwahati-city/bjp-hits-back-at-gaurav-gogoi-accuses-congress-of-political-frustration",
-      "domain": "sentinelassam.com",
-      "published": "20261123T033000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "臺灣之光 ！ 北醫大團隊勇奪2026波蘭國際發明展雙料大獎 | 健康 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1943483",
-      "domain": "setn.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "深读 | 老土木 ， 新玩法 - 社会",
-      "url": "https://fjnews.fjsen.com/2026-11/23/content_32287367.htm",
-      "domain": "fjnews.fjsen.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "时尚新潮 活力奔涌 ！ 2026广州文交会圆满收官 _ 广州日报大洋网",
-      "url": "https://news.dayoo.com/guangzhou/202611/23/139995_55026462.htm",
-      "domain": "news.dayoo.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "拼多多发布Q3财报 ： 新十年首年答卷 ， 质量优先于规模",
-      "url": "https://www.163.com/dy/article/LCDQ7T4905199NPP.html",
-      "domain": "163.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "从一句话到一台样机 ， 莫测智能发布 MOCE Designer",
-      "url": "https://www.ifanr.com/digest/1690941",
-      "domain": "ifanr.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "臺灣之光 ！ 北醫大團隊勇奪2026波蘭國際發明展雙料大獎 | 祝你健康 | 三立新聞網 HEALTH . SETN . COM",
-      "url": "https://health.setn.com/news/1943483",
-      "domain": "health.setn.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "充分发挥粤港澳大湾区建设先导作用 奋力在推进中国式现代化建设中走在前作示范挑大梁 _ 广州日报大洋网",
-      "url": "https://news.dayoo.com/guangzhou/202611/23/139995_55026465.htm",
-      "domain": "news.dayoo.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": " 《 新华每日电讯 》 头版推出重点报道 ： 1500余名学者赴南粤大地写论文何以可贵 ？_ 广州日报大洋网",
-      "url": "https://news.dayoo.com/guangdong/202611/23/139996_55026481.htm",
-      "domain": "news.dayoo.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "山西省委副书记 、 省长卢东亮莅临锦波生物 ， 鼓励强化科技创新与成果转化 _ 科技 _ 行业 _ 中金在线",
-      "url": "http://hy.stock.cnfol.com/dianzixinxijishu/20261123/32429535.shtml",
-      "domain": "hy.stock.cnfol.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "أرباح خيالية وهوية موحدة .. كل ما تريد معرفته عن عملاق الرعب الجديد",
-      "url": "https://akhbaregy.com/2026/11/23/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%AE%D9%8A%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D9%87%D9%88%D9%8A%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%83%D9%84-%D9%85%D8%A7-%D8%AA%D8%B1%D9%8A%D8%AF-%D9%85%D8%B9/",
-      "domain": "akhbaregy.com",
-      "published": "20261123T033000Z",
-      "language": "Arabic",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "曾为戴妃和好莱坞巨星打造珠宝 宝格丽第3代传人逝世 | 国际",
-      "url": "https://www.orientaldaily.com.my/news/international/2026/11/23/865068",
-      "domain": "orientaldaily.com.my",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "Full disclosure of US deals with Philippines sought",
-      "url": "https://asianews.network/full-disclosure-of-us-deals-with-philippines-sought/",
-      "domain": "asianews.network",
-      "published": "20261123T033000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "Platina unveils twin gold discoveries in WA Eastern Goldfields",
-      "url": "https://www.theage.com.au/business/companies/platina-unveils-twin-gold-discoveries-in-wa-eastern-goldfields-20261123-p61ghl.html",
-      "domain": "theage.com.au",
-      "published": "20261123T033000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "安居乐业共美好 _ 广州日报大洋网",
-      "url": "https://news.dayoo.com/china/202611/23/139997_55026499.htm",
-      "domain": "news.dayoo.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "高庚杓酒駕後8天竟入圍人氣獎 ！ 網友怒轟製作單位急撤名道歉 | 電視",
-      "url": "https://stars.udn.com/star/story/10091/9895714",
-      "domain": "stars.udn.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "早报｜曝苹果明年下半年发布iPhone 20与智能眼镜 / 丘成桐 ： AI证明黎曼猜想 ， 数学进入新纪元 / GTA6带动主机溢价 ， PS5 Pro涨至近1 . 6万元",
-      "url": "https://www.ifanr.com/1690857",
-      "domain": "ifanr.com",
-      "published": "20261123T033000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "味越山海 以食为桥 ---- 珠江桥牌联动中日名厨助力餐饮渠道创新发展 - 美通社PR - Newswire",
-      "url": "https://www.prnasia.com/story/557638-1.shtml",
-      "domain": "prnasia.com",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "COP31 collapse does not change the alarming facts about climate extremes , UN chief warns – The Moderate Voice",
-      "url": "https://themoderatevoice.com/cop31s-collapse-does-not-change-the-alarming-facts-about-climate-extremes-un-chief-warns/",
-      "domain": "themoderatevoice.com",
-      "published": "20261123T023000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "  二十四节气  列入联合国  非遗  名录十周年记",
-      "url": "https://www.qstheory.cn/20261123/af0bfba4e8c3465798fa6234a22726bc/c.html",
-      "domain": "qstheory.cn",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "马来西亚学子在厦门体验  王船之旅  - 文体 - 东南网厦门频道",
-      "url": "http://xm.fjsen.com/2026-11/23/content_32287308.htm",
-      "domain": "xm.fjsen.com",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "香山科学会议上 ， 专家建议 打造通用基座 ， 让农业AI  跑起来  ",
-      "url": "https://www.stdaily.com/web/gdxw/2026-11/23/content_617387.html",
-      "domain": "stdaily.com",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": " 《 黑神话 ： 悟空 》 美术总监杨奇谈 《 GTA 6 》： 工业化  一词是对其贬损 ， 昂贵且低效的艺术品 _ 新浪科技 _ 新浪网",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-11-23/doc-inizsqqq0781412.shtml",
-      "domain": "finance.sina.com.cn",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "科普之光耀南疆 2026年  科学教育天山行  活动在新疆启动",
-      "url": "https://www.stdaily.com/web/gdxw/2026-11/22/content_617311.html",
-      "domain": "stdaily.com",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "Nemačka industrija pred novim talasom štrajkova : Više od 23 . 000 radnika traži veće plate , poslodavci nude znatno manje",
-      "url": "https://naslovi.net/2026-11-23/kurir/nemacka-industrija-pred-novim-talasom-strajkova-vise-od-23-000-radnika-trazi-vece-plate-poslodavci-nude-znatno-manje/42640875",
-      "domain": "naslovi.net",
-      "published": "20261123T023000Z",
-      "language": "Serbian",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "Molly Meldrum dead at 83 : A life of music and tragedy",
-      "url": "https://www.cairnspost.com.au/entertainment/celebrity-life/inside-music-legend-molly-meldrums-tragic-final-years-before-his-death-not-the-same-molly/news-story/ba5c3566f87ef734f8640a44d91391ba?nk=1a6a8ad62c3e741ca541583a7c92c345-1795400219",
-      "domain": "cairnspost.com.au",
-      "published": "20261123T023000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "8000亿元  金融活水  投向了哪些项目",
-      "url": "https://www.qstheory.cn/20261123/391f920173b844518bbf615b2d7c4da2/c.html",
-      "domain": "qstheory.cn",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "  It Is Fractured  - BOB & SHERI",
-      "url": "https://bobandsheri.com/it-is-fractured/",
-      "domain": "bobandsheri.com",
-      "published": "20261123T023000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "PPT拿奖 、 大厂蹭量 、 投资人白嫖 ： AI黑客松快被搞臭了",
-      "url": "https://finance.sina.com.cn/tech/discovery/2026-11-23/doc-inizsqqn8423544.shtml",
-      "domain": "finance.sina.com.cn",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "两岸中小学生研学寻根觅源",
-      "url": "https://news.fznews.com.cn/fzyw/20261123/6b03906f850ff.shtml",
-      "domain": "news.fznews.com.cn",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "老手艺  创  出新市场 ！ 在临沂 ， 中国结用上螺钿工艺 ， 木旋玩具借直播间打开销路",
-      "url": "https://www.163.com/dy/article/LCDN49V30530WJIN.html",
-      "domain": "163.com",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "유재석  핑계고  시상식에  음주운전  고경표가 후보 ?… 제작진  충분히 검토 못했다  사과",
-      "url": "https://biz.heraldcorp.com/article/10945957",
-      "domain": "biz.heraldcorp.com",
-      "published": "20261123T023000Z",
-      "language": "Korean",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "环境 _ 环科频道 _ 财新网",
-      "url": "https://science.caixin.com/environment/",
-      "domain": "science.caixin.com",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "8000亿元  金融活水  投向了哪些项目 （ 财经深一度 ） 对三家政策性银行新型政策性金融工具落地情况的调研 _ 新闻频道 _ 中国青年网",
-      "url": "https://news.youth.cn/gn/202611/t20261123_16979310.htm",
-      "domain": "news.youth.cn",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "Molly Meldrum dies after a long battle with ill health",
-      "url": "https://www.cairnspost.com.au/entertainment/celebrity-life/molly-meldrum-dies-after-a-long-battle-with-ill-health/news-story/9ec9187671063a7fae97268af206cf99?nk=84acac3ba27704e113e89f8939cdef9e-1795400204",
-      "domain": "cairnspost.com.au",
-      "published": "20261123T023000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "IISS : российская МБР « Сармат » готовится к пуску",
-      "url": "https://u-f.ru/news/army/u10/2026/11/23/429650",
-      "domain": "u-f.ru",
-      "published": "20261123T023000Z",
-      "language": "Russian",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "金融界财经早餐 ： 全球集体救市 ， A股三箭齐发 ， 4000亿增量资金将至 ， 18只主动ETF今日上市 ， 华友钴业等掀新一轮回购潮",
-      "url": "https://finance.jrj.com.cn/2026/11/23081959227286.shtml",
-      "domain": "finance.jrj.com.cn",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": " 【 评论 】 从微软宕机说起 ： 比  完美风暴  更危险的 ， 是跨系统全球复合危机 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202611233937088327.html",
-      "domain": "finance.eastmoney.com",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "郭文貴紐約豪宅800萬美元賤賣 創史上最慘虧損 | 郭文貴豪宅 | 豪宅賤賣 | 判刑30年",
-      "url": "https://www.ntdtv.com/b5/2026/11/23/a104152890.html",
-      "domain": "ntdtv.com",
-      "published": "20261123T023000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "Feature : AG Directive on Investigations : Rights on Paper , Rights in the Procedure",
-      "url": "https://thechronicle.com.gh/feature-ags-directive-on-investigations-rights-on-paper-rights-in-the-procedure/",
-      "domain": "thechronicle.com.gh",
-      "published": "20261123T023000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "中国经济看  新  丨从  尝鲜  到  潮流 ， 智能穿戴打开消费新空间 _ 中国网",
-      "url": "http://news.china.com.cn/2026-11/23/content_118785014.shtml",
-      "domain": "news.china.com.cn",
-      "published": "20261123T003000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "一周展望 ： 感恩节前数据扎堆 ， 10月核心PCE携美联储褐皮书拷问加息预期 ！ ",
-      "url": "https://stock.jrj.com.cn/2026/11/23074359227179.shtml",
-      "domain": "stock.jrj.com.cn",
-      "published": "20261123T003000Z",
-      "language": "Chinese",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "광부가 탄광서 쥐에게 밥 준 이유 ?… 살기 위해서  [ 트래블ON ] ",
-      "url": "https://biz.heraldcorp.com/article/10945511",
-      "domain": "biz.heraldcorp.com",
-      "published": "20261123T003000Z",
-      "language": "Korean",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "Let weigh the cons and pros of this market to find a way forward",
-      "url": "https://www.cnbc.com/investingclub/2026/11/22/lets-weigh-the-cons-and-pros-of-this-market-to-find-a-way-forward.html",
-      "domain": "cnbc.com",
-      "published": "20261123T003000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "Europe Laments - The COP31 Global Climate Change Assembly Ends Without a Draft Agreement",
-      "url": "https://theconservativetreehouse.com/blog/2026/11/22/europe-laments-the-cop31-global-climate-change-assembly-ends-without-a-draft-agreement/",
-      "domain": "theconservativetreehouse.com",
-      "published": "20261123T003000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "لويس فريرجان : حين يتنكر المستشرق بِبِزَّة العسكري",
-      "url": "https://www.alakhbar.info/6b035438b86ffd00018422fe/",
-      "domain": "alakhbar.info",
-      "published": "20261122T223000Z",
-      "language": "Arabic",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    },
-    {
-      "source_tier": 3,
-      "status": "discovery",
-      "title": "Saudi Arabia turns to Ukraine , South Korea and others to counter attacks",
-      "url": "https://www.stripes.com/theaters/middle_east/2026-11-22/saudi-arabia-weapons-23544624.html",
-      "domain": "stripes.com",
-      "published": "20261122T223000Z",
-      "language": "English",
-      "retrieved_at": "2026-11-23T18:15:33+00:00",
-      "reviewed": false
-    }
-  ],
+  "wide_web_candidates": [],
   "wide_web_status": {
-    "status": "ok"
+    "source_tier": 3,
+    "status": "error",
+    "error": "HTTP Error 429: Too Many Requests",
+    "retrieved_at": "2026-11-30T19:19:54+00:00"
   }
 }
