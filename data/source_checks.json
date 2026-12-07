@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T19:19:54+00:00",
+  "generated_at": "2026-12-07T19:42:17+00:00",
   "checks": [
     {
       "id": "fcx",
       "name": "Freeport-McMoRan",
       "tier": 1,
       "url": "https://investors.fcx.com/rss/pressrelease.aspx",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
       "fingerprint": "1844dac0d69b7adf6e9ab7328381e05d2a666c46316fee83d6d1d2d73e095ac3",
       "changed": false,
@@ -22,22 +22,22 @@
       "name": "Ivanhoe Mines",
       "tier": 1,
       "url": "https://www.ivanhoemines.com/news-stories/",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
-      "fingerprint": "1fb057f3b036cb6ac4248fc5b759108bd5c4d23da2ad2a79d5eddc7493ada350",
+      "fingerprint": "1d540ac57f052fd77a7902b68864d8542648c9259ef4a854955171c03b111f77",
       "changed": true,
       "keyword_hits": [
         "Kamoa",
         "Kakula"
       ],
-      "content_sample": "Learn More Operations Operations Kamoa-Kakula Copper Complex Platreef Mine Kipushi Mine Western Forelands Exploration Project Other Exploration Close Latest Investor Presentation Download 30 Nov 26 TSX: IVN CA$6.65 -0.15% 27 Nov 26 OTCQX: IVPAF US$4.69 +6.59% Sustainability Sustainability Overview Sustainability Governance People Prosperity Planet Contact Us Careers --> Close Latest Sustainability Report Download Investors Investors News Releases"
+      "content_sample": "Learn More Operations Operations Kamoa-Kakula Copper Complex Platreef Mine Kipushi Mine Western Forelands Exploration Project Other Exploration Close Latest Investor Presentation Download 07 Dec 26 TSX: IVN CA$6.43 +1.74% 04 Dec 26 OTCQX: IVPAF US$4.44 -3.06% Sustainability Sustainability Overview Sustainability Governance People Prosperity Planet Contact Us Careers --> Close Latest Sustainability Report Download Investors Investors News Releases"
     },
     {
       "id": "antofagasta",
       "name": "Antofagasta plc",
       "tier": 1,
       "url": "https://www.antofagasta.co.uk/investors/news/",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
       "fingerprint": "bc90f9c4ba77a730df3be0ba777bc0c9fb8dcaadf45615f1105cf88bf2de6f03",
       "changed": false,
@@ -53,7 +53,7 @@
       "name": "First Quantum Minerals",
       "tier": 1,
       "url": "https://www.first-quantum.com/news/",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
       "fingerprint": "2459d5d2316cad2150f639d894db5613a61de85b2b182bc543c5b95f47ee20fe",
       "changed": false,
@@ -70,7 +70,7 @@
       "name": "BHP",
       "tier": 1,
       "url": "https://www.bhp.com/news/media-centre/releases",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
       "fingerprint": "bfdc6493bab5a2699133ecfee0739cb2b1cc32a0e91d1c4aa1a7b6e2d08e260c",
@@ -82,9 +82,9 @@
       "name": "Rio Tinto",
       "tier": 1,
       "url": "https://www.riotinto.com/news/releases",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
-      "fingerprint": "13316433d75320f0fdd71911f94482a92f1a4ebb6c4ee66884a10f0e29e06a7a",
+      "fingerprint": "6ef07f461192cf2b53f36fa086f478c1f638745c2a83b5153b23cddab766ea44",
       "changed": true,
       "keyword_hits": [
         "Oyu Tolgoi",
@@ -99,26 +99,27 @@
       "name": "Glencore",
       "tier": 1,
       "url": "https://www.glencore.com/media-and-insights/news",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
-      "fingerprint": "e425a40692153bf8d88568994535891c4685e4d0d915583f146b987c885093c4",
-      "changed": false,
+      "fingerprint": "f468eb4daf78a9d5a05e1511541d55995bbc3e4c5bec69c1aee26c8835b6d1fd",
+      "changed": true,
       "keyword_hits": [
         "copper",
         "Mutanda",
-        "Collahuasi"
+        "Collahuasi",
+        "Antapaccay"
       ],
-      "content_sample": "News Who we are What we do Sustainability Careers Investors Media Suppliers Our websites Publications World map Contact us Who we are What we do Sustainability Careers Investors Media Suppliers Who we are Overview At a glance At The Core Our Purpose and Values Our Code of Conduct Our Policies Our business model and strategy Our history Leadership Governance Transparency What we do Overview Metals & minerals Overview Copper Cobalt Nickel Zinc & Le"
+      "content_sample": "Glencore achieves land access for the Coroccohuayco project at Antapaccay Who we are What we do Sustainability Careers Investors Media Suppliers Our websites Publications World map Contact us Who we are What we do Sustainability Careers Investors Media Suppliers Who we are Overview At a glance At The Core Our Purpose and Values Our Code of Conduct Our Policies Our business model and strategy Our history Leadership Governance Transparency What we "
     },
     {
       "id": "codelco",
       "name": "Codelco",
       "tier": 1,
       "url": "https://www.codelco.com/en/prensa",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
       "fingerprint": "9bba238d6a1ac4f7e69024c2c40f9dda36ca44c87f531a8dfb3e9c8ff5134507",
-      "changed": true,
+      "changed": false,
       "keyword_hits": [
         "El Teniente",
         "copper",
@@ -131,23 +132,23 @@
       "name": "Lundin Mining",
       "tier": 1,
       "url": "https://lundinmining.com/news/",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
-      "fingerprint": "03c08d207aefc323bf3f407d2f197b4d1f3a2320ee9487e0dfd1f7507c28dba8",
+      "fingerprint": "815c7555bc9716d26d85acdb745bdec06c276ff68115c7be8acd8f44f6a8de3f",
       "changed": true,
       "keyword_hits": [
         "Caserones",
         "Candelaria",
         "copper"
       ],
-      "content_sample": "Lundin Mining | News Free cookie consent management tool by TermsFeed TSX:LUN $24.52 NASDAQ STOCKHOLM LUMI kr177.00 About History Governance Leadership Contact Our Portfolio Operations Candelaria Mining Complex Caserones Chapada Projects Vicuña Project Los Helados Vicuña District Reserves & Resources Investors Stock Information & Dividends Presentations Events Financial Reports Corporate Filings Analyst Coverage Investor Resources Guidance Sustai"
+      "content_sample": "Lundin Mining | News Free cookie consent management tool by TermsFeed TSX:LUN $25.99 NASDAQ STOCKHOLM LUMI kr187.00 About History Governance Leadership Contact Our Portfolio Operations Candelaria Mining Complex Caserones Chapada Projects Vicuña Project Los Helados Vicuña District Reserves & Resources Investors Stock Information & Dividends Presentations Events Financial Reports Corporate Filings Analyst Coverage Investor Resources Guidance Sustai"
     },
     {
       "id": "teck",
       "name": "Teck",
       "tier": 1,
       "url": "https://www.teck.com/news/news-releases/",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
       "fingerprint": "5227c94610155fb83bce05a20950262550965cda82ff26d539ca232295a974b1",
       "changed": false,
@@ -163,19 +164,21 @@
       "name": "International Copper Study Group",
       "tier": 2,
       "url": "https://icsg.org/press-releases/",
-      "checked_at": "2026-11-30T19:19:54+00:00",
-      "status": "error",
-      "error": "The read operation timed out",
-      "fingerprint": "b23f396077806c72953e8fbe4e6e9a291282b3228b193cd85bff9ac55651092d",
-      "changed": false,
-      "keyword_hits": []
+      "checked_at": "2026-12-07T19:42:17+00:00",
+      "status": "ok:200",
+      "fingerprint": "ab7a8313eae2ae08b1551811e0273588fe6d0c6f37fadbb8722f43eba41f8718",
+      "changed": true,
+      "keyword_hits": [
+        "copper"
+      ],
+      "content_sample": "Press Releases – International Copper Study Group Skip to content Search for: Press Releases icsg 2021-09-26T10:23:20+00:00 ORGANIZATION The Study Group Member Countries Membership Procedure Committees Secretariat Recruitment ABOUT COPPER What Is Copper Long Term Availability of Copper Selected Copper Statistics Copper Recycling ACTIVITIES Statistical Environmental and Economic IAP – Industry Advisory Panel Meetings and Events PUBLICATIONS Public"
     },
     {
       "id": "iea-minerals",
       "name": "IEA Critical Minerals",
       "tier": 2,
       "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "error",
       "error": "HTTP Error 403: Forbidden",
       "fingerprint": "00ef402ba275ec83896119ef0175af5608891e71f32ce4a22e64da08b41df28f",
@@ -187,10 +190,10 @@
       "name": "World Bank Commodity Markets",
       "tier": 2,
       "url": "https://www.worldbank.org/en/research/commodity-markets",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
-      "fingerprint": "8eb91c0f2b4b2ca5fcc5f89c6440a4bc3920c1a87a38f07a3a46034bef391d93",
-      "changed": false,
+      "fingerprint": "b0a37361ac1b82d5a5d6809800ef92ab21d8e402a73c63fa40b19f30ffe4b1a2",
+      "changed": true,
       "keyword_hits": [
         "copper",
         "commodity markets outlook"
@@ -202,7 +205,7 @@
       "name": "USGS Copper Statistics",
       "tier": 2,
       "url": "https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
       "fingerprint": "8a0018754af4106313f06df3c74d2963aefeb9e39247bdc6eef151a2a62bd03d",
       "changed": false,
@@ -217,9 +220,9 @@
       "name": "COCHILCO",
       "tier": 2,
       "url": "https://www.cochilco.cl/",
-      "checked_at": "2026-11-30T19:19:54+00:00",
+      "checked_at": "2026-12-07T19:42:17+00:00",
       "status": "ok:200",
-      "fingerprint": "b208b5f12c1cbf65900a1ea2eeb909a252b5323b5c1fcab3d51f37faf0fd8dc7",
+      "fingerprint": "d7d10a836ba9682d87d45256992f51351ffe6beaa225bfb727d764efa59f2618",
       "changed": true,
       "keyword_hits": [
         "cobre",

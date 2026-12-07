@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:19:54+00:00",
+  "generated_at": "2026-12-07T19:42:17+00:00",
   "review_required": true,
   "curated_candidates": [
     {
@@ -11,7 +11,7 @@
         "Kamoa",
         "Kakula"
       ],
-      "retrieved_at": "2026-11-30T19:19:54+00:00",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
       "reviewed": false
     },
     {
@@ -25,20 +25,21 @@
         "copper",
         "production"
       ],
-      "retrieved_at": "2026-11-30T19:19:54+00:00",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
       "reviewed": false
     },
     {
       "source_tier": 1,
       "status": "source-changed",
-      "title": "New content detected: Codelco",
-      "url": "https://www.codelco.com/en/prensa",
+      "title": "New content detected: Glencore",
+      "url": "https://www.glencore.com/media-and-insights/news",
       "keyword_hits": [
-        "El Teniente",
         "copper",
-        "production"
+        "Mutanda",
+        "Collahuasi",
+        "Antapaccay"
       ],
-      "retrieved_at": "2026-11-30T19:19:54+00:00",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
       "reviewed": false
     },
     {
@@ -51,7 +52,30 @@
         "Candelaria",
         "copper"
       ],
-      "retrieved_at": "2026-11-30T19:19:54+00:00",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 2,
+      "status": "source-changed",
+      "title": "New content detected: International Copper Study Group",
+      "url": "https://icsg.org/press-releases/",
+      "keyword_hits": [
+        "copper"
+      ],
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 2,
+      "status": "source-changed",
+      "title": "New content detected: World Bank Commodity Markets",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "keyword_hits": [
+        "copper",
+        "commodity markets outlook"
+      ],
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
       "reviewed": false
     },
     {
@@ -64,15 +88,563 @@
         "Chile",
         "mercado"
       ],
-      "retrieved_at": "2026-11-30T19:19:54+00:00",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
       "reviewed": false
     }
   ],
-  "wide_web_candidates": [],
+  "wide_web_candidates": [
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "이번주 OC송년 모임",
+      "url": "https://www.koreatimes.com/article/11634214",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "UC 대입 필수과목 대대적 손질 … AI 시대 교육 대전환",
+      "url": "https://www.koreatimes.com/article/11634222",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Who is too big to fail ? ",
+      "url": "https://www.itweb.co.za/article/who-is-too-big-to-fail/6GxRKqYQOwlqb3Wj",
+      "domain": "itweb.co.za",
+      "published": "20261207T114500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "자사주 매입 사상 최대 ... 3분기까지 8 , 254억달러",
+      "url": "https://www.koreatimes.com/article/11634249",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "장애인 채용 거부 인앤아웃 , 2 , 100만불 배상 평결",
+      "url": "https://www.koreatimes.com/article/11634224",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "40여 년 공직생활 마무리 , 캐런 배스 LA 시장 환송행사",
+      "url": "https://www.koreatimes.com/article/11634232",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "트럼프 ,  미국 공장 안지으면 300 % 관세  ",
+      "url": "https://www.koreatimes.com/article/11634248",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "深耕地标品牌培育 靖江香沙芋闯出大市场",
+      "url": "https://www.yangtse.com/news/jiangsu/202612/t20261207_420024.html",
+      "domain": "yangtse.com",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "人类终于找到红斑狼疮的  命门 - 钛媒体官方网站",
+      "url": "https://www.tmtpost.com/8231625.html",
+      "domain": "tmtpost.com",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "실업수당 청구 … 57년여 만에 최저",
+      "url": "https://www.koreatimes.com/article/11634253",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "엔비디아 , SEC 보고 연기 ...  재무통제 중대결함  이유",
+      "url": "https://www.koreatimes.com/article/11634250",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "온라인서 산 열쇠로 운전실 침입 확인 … 부산도시철도 , 잠금장치 전면 교체키로",
+      "url": "https://www.busan.com/view/busan/view.php?code=2026120717002305953",
+      "domain": "busan.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "وكيل زراعة الشرقية يتابع صرف الأسمدة المدعمة للموسم الشتوي",
+      "url": "https://www.vetogate.com/5786104",
+      "domain": "vetogate.com",
+      "published": "20261207T114500Z",
+      "language": "Arabic",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "骗打工人最狠的网红褪黑素 ， 偷偷剂量超标给人 「 弄晕了 」 ",
+      "url": "https://news.pedaily.cn/202612/572895.shtml",
+      "domain": "news.pedaily.cn",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Bayraktar AKINCI , dev Sovyet kargo uçağını vurdu",
+      "url": "https://www.donanimhaber.com/bayraktar-akinci-dev-sovyet-kargo-ucagini-vurdu--213835",
+      "domain": "donanimhaber.com",
+      "published": "20261207T114500Z",
+      "language": "Turkish",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Генади Кондарев пред ФАКТИ : Ел Ниньо ще стигне до кошницата ни с храна ᐉ Новини от Fakti . bg - България",
+      "url": "https://fakti.bg/bulgaria/1108705-genadi-kondarev-pred-fakti-el-ninyo-shte-stigne-do-koshnicata-ni-s-hrana",
+      "domain": "fakti.bg",
+      "published": "20261207T114500Z",
+      "language": "Bulgarian",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "具身智能们打算出海去 「 干活 」 ",
+      "url": "https://news.pedaily.cn/202612/572896.shtml",
+      "domain": "news.pedaily.cn",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "앤드류 김 시의원 공식 취임",
+      "url": "https://www.koreatimes.com/article/11634221",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "  스카이댄스 , 내년 대규모 구조조정  ",
+      "url": "https://www.koreatimes.com/article/11634242",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Minister Krajewski w Chinach . Wywalczy przełom dla polskich hodowców ? ",
+      "url": "https://www.topagrar.pl/articles/polityka-rolna/minister-krajewski-w-chinach-wywalczy-przelom-dla-polskich-hodowcow-2696659",
+      "domain": "topagrar.pl",
+      "published": "20261207T114500Z",
+      "language": "Polish",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "AI시대 , 우리가 지켜야 할 본질은",
+      "url": "https://www.koreatimes.com/article/11634216",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "트럼프 백악관 새 대변인에 마이크 왈츠 유엔대사 임명",
+      "url": "https://www.koreatimes.com/article/11634229",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "구멍 뚫린 정보망",
+      "url": "https://www.koreatimes.com/article/11634260",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Chapecoense plane crash survivor Alan Ruschel :  I need to tell my story  ",
+      "url": "https://www.aol.co.uk/articles/chapecoense-plane-crash-survivor-alan-060021000.html",
+      "domain": "aol.co.uk",
+      "published": "20261207T114500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "에어프레미아 , 한국행 항공권 할인",
+      "url": "https://www.koreatimes.com/article/11634246",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "미군 F - 16 추락 … 아군 오인사격 조사  ",
+      "url": "https://www.koreatimes.com/article/11634209",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "현대차그룹 , 암참  비즈니스 얼라이언스 어워즈  수상",
+      "url": "https://www.koreatimes.com/article/11634255",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "미군 , 니달 하산 총살형 결국 집행",
+      "url": "https://www.koreatimes.com/article/11634208",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "装修买建材别瞎买 ！ 这 5 种假货泛滥 ， 外行很难分辨 ， 亏得不明不白",
+      "url": "https://www.163.com/dy/article/LDINF0J10556EL1O.html",
+      "domain": "163.com",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": " 「 日本プロ野球は大きな転換期 」 飯島彰己新コミッショナー 、 課題解決に意欲 主な一問一答",
+      "url": "https://www.sankei.com/article/20261207-UHOYMK5XWFM3PBXPGZFMYV6UUE/",
+      "domain": "sankei.com",
+      "published": "20261207T114500Z",
+      "language": "Japanese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "  领航级智能工厂  背后 ： 近百台珞石复合机器人如何破解精密制造柔性困局",
+      "url": "https://baijiahao.baidu.com/s?id=1883910464619445665",
+      "domain": "baijiahao.baidu.com",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "  청담동 아파트 출입금지 ?… 배달노조 , 항의 기자회견 예고",
+      "url": "https://www.heraldk.com/article/2026120701470286670",
+      "domain": "heraldk.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "鹿明机器人数亿元 A+ 轮融资落地 ， 打造可复用的机器人技能基础设施",
+      "url": "https://news.pedaily.cn/202612/572903.shtml",
+      "domain": "news.pedaily.cn",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Phê duyệt Đề án bảo đảm an ninh nguồn nước và an toàn đập , hồ chứa nước tầm nhìn đến năm 2045",
+      "url": "https://baochinhphu.vn/phe-duyet-de-an-bao-dam-an-ninh-nguon-nuoc-va-an-toan-dap-ho-chua-nuoc-tam-nhin-den-nam-2045-102261207180601424.htm",
+      "domain": "baochinhphu.vn",
+      "published": "20261207T114500Z",
+      "language": "Vietnamese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "코로나 새 변이  페리조브  급확산 ... 재유행 주의",
+      "url": "https://www.koreatimes.com/article/11634234",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "تحذيرات أمام الشيوخ من تداعيات الذكاء الاصطناعي على الوظائف",
+      "url": "https://www.vetogate.com/5786179",
+      "domain": "vetogate.com",
+      "published": "20261207T114500Z",
+      "language": "Arabic",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "보이는 비지니스 인터뷰",
+      "url": "https://www.koreatimes.com/article/11634257",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "<새벽 빛 편지> 느림의 미학",
+      "url": "https://www.koreatimes.com/article/11634218",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "이웃케어  윈터 페스티벌 … KAF 등 참여 1 , 500여명  웃음꽃  ",
+      "url": "https://www.koreatimes.com/article/11634225",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "동포청 내년 예산 37 % 증가 ... 한글학교 교육강화 등 투입",
+      "url": "https://www.koreatimes.com/article/11634230",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "불체자 자진 출국 지원금 3 , 000달러로",
+      "url": "https://www.koreatimes.com/article/11634205",
+      "domain": "koreatimes.com",
+      "published": "20261207T114500Z",
+      "language": "Korean",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "10分钟筛完200套房 ， 进化版豆包  帮我识破假地铁房 - 钛媒体官方网站",
+      "url": "https://www.tmtpost.com/8231633.html",
+      "domain": "tmtpost.com",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "LGES battery production hit by cyberattack",
+      "url": "https://www.just-auto.com/news/lges-battery-production-hit-by-cyberattack/",
+      "domain": "just-auto.com",
+      "published": "20261207T114500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Audemars Piguet ha messo una chitarra dentro il Royal Oak e adesso suona lora",
+      "url": "https://www.gqitalia.it/article/audemars-piguet-royal-oak-ripetizione-minuti-supersonnerie",
+      "domain": "gqitalia.it",
+      "published": "20261207T114500Z",
+      "language": "Italian",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "月薪2万 ， 也吃不起一串40块的糖葫芦",
+      "url": "https://news.pedaily.cn/202612/572898.shtml",
+      "domain": "news.pedaily.cn",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "逐浪  水立方 ， 宁波泳将的坚守 、 突破与成长 - 要闻 - 中国宁波网",
+      "url": "http://www.cnnb.com.cn/yongpai/static_pages/news/2026/12/07/6b16896be4b0371c28d11649.html",
+      "domain": "cnnb.com.cn",
+      "published": "20261207T114500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Ναι στα μπλόκα ή στον διάλογο ; ",
+      "url": "https://www.tanea.gr/print/2026/12/06/economy/nai-sta-mploka-i-ston-dialogo/",
+      "domain": "tanea.gr",
+      "published": "20261206T160000Z",
+      "language": "Greek",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "特斯拉辅助驾驶入华 ： 迟到七年落地 ， 实测暴露本土化短板",
+      "url": "https://original.ifeng.com/c/8ydz1soMM8Z",
+      "domain": "original.ifeng.com",
+      "published": "20261206T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "把自防自救本领交到群众手中",
+      "url": "http://www.legaldaily.com.cn/index/content/2026-12/06/content_9503585.html",
+      "domain": "legaldaily.com.cn",
+      "published": "20261206T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "天山股份处罚不触及退市风险警示 更正整改已完成 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612063948584658.html",
+      "domain": "finance.eastmoney.com",
+      "published": "20261206T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-07T19:42:17+00:00",
+      "reviewed": false
+    }
+  ],
   "wide_web_status": {
-    "source_tier": 3,
-    "status": "error",
-    "error": "HTTP Error 429: Too Many Requests",
-    "retrieved_at": "2026-11-30T19:19:54+00:00"
+    "status": "ok"
   }
 }

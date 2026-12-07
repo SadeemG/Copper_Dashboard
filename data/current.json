@@ -1,9 +1,9 @@
 {
   "meta": {
-    "as_of": "30 November 2026",
-    "generated_at": "2026-11-30T19:19:54+00:00",
-    "next_refresh": "7 December 2026",
-    "sources_checked": 12,
+    "as_of": "7 December 2026",
+    "generated_at": "2026-12-07T19:42:17+00:00",
+    "next_refresh": "14 December 2026",
+    "sources_checked": 13,
     "review_status": "candidate changes awaiting analyst review",
     "schema_version": 1
   },
