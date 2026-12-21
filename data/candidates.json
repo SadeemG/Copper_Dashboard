@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-15T01:54:01+00:00",
+  "generated_at": "2026-12-21T15:30:57+00:00",
   "review_required": true,
   "curated_candidates": [
+    {
+      "source_tier": 1,
+      "status": "source-changed",
+      "title": "New content detected: Freeport-McMoRan",
+      "url": "https://investors.fcx.com/rss/pressrelease.aspx",
+      "keyword_hits": [
+        "Grasberg",
+        "copper",
+        "production"
+      ],
+      "retrieved_at": "2026-12-21T15:30:57+00:00",
+      "reviewed": false
+    },
     {
       "source_tier": 1,
       "status": "source-changed",
@@ -11,7 +24,7 @@
         "Kamoa",
         "Kakula"
       ],
-      "retrieved_at": "2026-12-15T01:54:01+00:00",
+      "retrieved_at": "2026-12-21T15:30:57+00:00",
       "reviewed": false
     },
     {
@@ -24,7 +37,7 @@
         "copper",
         "production"
       ],
-      "retrieved_at": "2026-12-15T01:54:01+00:00",
+      "retrieved_at": "2026-12-21T15:30:57+00:00",
       "reviewed": false
     },
     {
@@ -37,18 +50,19 @@
         "Candelaria",
         "copper"
       ],
-      "retrieved_at": "2026-12-15T01:54:01+00:00",
+      "retrieved_at": "2026-12-21T15:30:57+00:00",
       "reviewed": false
     },
     {
       "source_tier": 2,
       "status": "source-changed",
-      "title": "New content detected: International Copper Study Group",
-      "url": "https://icsg.org/press-releases/",
+      "title": "New content detected: USGS Copper Statistics",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information",
       "keyword_hits": [
-        "copper"
+        "copper",
+        "production"
       ],
-      "retrieved_at": "2026-12-15T01:54:01+00:00",
+      "retrieved_at": "2026-12-21T15:30:57+00:00",
       "reviewed": false
     },
     {
@@ -61,7 +75,7 @@
         "Chile",
         "mercado"
       ],
-      "retrieved_at": "2026-12-15T01:54:01+00:00",
+      "retrieved_at": "2026-12-21T15:30:57+00:00",
       "reviewed": false
     }
   ],
@@ -70,6 +84,6 @@
     "source_tier": 3,
     "status": "error",
     "error": "HTTP Error 429: Too Many Requests",
-    "retrieved_at": "2026-12-15T01:54:01+00:00"
+    "retrieved_at": "2026-12-21T15:30:57+00:00"
   }
 }
