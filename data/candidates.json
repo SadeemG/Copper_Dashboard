@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-21T15:30:57+00:00",
+  "generated_at": "2026-12-28T16:46:30+00:00",
   "review_required": true,
   "curated_candidates": [
-    {
-      "source_tier": 1,
-      "status": "source-changed",
-      "title": "New content detected: Freeport-McMoRan",
-      "url": "https://investors.fcx.com/rss/pressrelease.aspx",
-      "keyword_hits": [
-        "Grasberg",
-        "copper",
-        "production"
-      ],
-      "retrieved_at": "2026-12-21T15:30:57+00:00",
-      "reviewed": false
-    },
     {
       "source_tier": 1,
       "status": "source-changed",
@@ -24,7 +11,7 @@
         "Kamoa",
         "Kakula"
       ],
-      "retrieved_at": "2026-12-21T15:30:57+00:00",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
       "reviewed": false
     },
     {
@@ -37,7 +24,7 @@
         "copper",
         "production"
       ],
-      "retrieved_at": "2026-12-21T15:30:57+00:00",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
       "reviewed": false
     },
     {
@@ -50,19 +37,18 @@
         "Candelaria",
         "copper"
       ],
-      "retrieved_at": "2026-12-21T15:30:57+00:00",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
       "reviewed": false
     },
     {
       "source_tier": 2,
       "status": "source-changed",
-      "title": "New content detected: USGS Copper Statistics",
-      "url": "https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information",
+      "title": "New content detected: International Copper Study Group",
+      "url": "https://icsg.org/press-releases/",
       "keyword_hits": [
-        "copper",
-        "production"
+        "copper"
       ],
-      "retrieved_at": "2026-12-21T15:30:57+00:00",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
       "reviewed": false
     },
     {
@@ -75,15 +61,563 @@
         "Chile",
         "mercado"
       ],
-      "retrieved_at": "2026-12-21T15:30:57+00:00",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
       "reviewed": false
     }
   ],
-  "wide_web_candidates": [],
+  "wide_web_candidates": [
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Gia Lai : Xử phạt hơn 54 tỷ đồng qua hệ thống  phạt nguội  trong năm 2026",
+      "url": "https://baomoi.com/gia-lai-xu-phat-hon-54-ty-dong-qua-he-thong-phat-nguoi-trong-nam-2026-c56870842.epi",
+      "domain": "baomoi.com",
+      "published": "20261228T161500Z",
+      "language": "Vietnamese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "从药品研发到科学营养 ， 科瑞德制药以五大标准构建医学营养食品研发体系 _ 中华网",
+      "url": "https://hea.china.com/articles/20261228/202612282004316.html",
+      "domain": "hea.china.com",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "India Global Trade Agreements : A Historic Opportunity to Transform Indian Manufacturing",
+      "url": "http://www.middleeaststar.com/news/279529718/india-global-trade-agreements-a-historic-opportunity-to-transform-indian-manufacturing",
+      "domain": "middleeaststar.com",
+      "published": "20261228T161500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Why You Are Well - Positioned to Survive 2027 and Beyond – NaturalNews . com",
+      "url": "https://www.naturalnews.com/2026-12-28-why-you-are-well-positioned-to-survive-2027.html",
+      "domain": "naturalnews.com",
+      "published": "20261228T161500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "SOHM , Inc . Highlights 2026 Commercial and Biotechnology Progress and Outlines 2027 Growth Priorities",
+      "url": "http://www.bostonstar.com/news/279529899/sohm-inc-highlights-2026-commercial-and-biotechnology-progress-and-outlines-2027-growth-priorities",
+      "domain": "bostonstar.com",
+      "published": "20261228T161500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "证券ETF天弘 ( 159841 ): 天弘中证全指证券公司交易型开放式指数证券投资基金托管协议 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228005056.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Бразилия , Мексика , ЮАР и Канада осудили удары США по Кубе",
+      "url": "https://www.interfax.ru/world/1139429",
+      "domain": "interfax.ru",
+      "published": "20261228T161500Z",
+      "language": "Russian",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "多部门研究部署 ， 2027年要做这些事 ！ ",
+      "url": "http://news.cyol.com/gb/news/articles/2026-12/28/content_mOAn8lhVLZ.html",
+      "domain": "news.cyol.com",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Overnight - The U . S . Military Strikes Cuban Drone Manufacturing Facility at Naval Shipyard in Havana",
+      "url": "https://theconservativetreehouse.com/blog/2026/12/28/overnight-the-u-s-military-strikes-cuban-drone-manufacturing-facility-at-naval-shipyard-in-havana/",
+      "domain": "theconservativetreehouse.com",
+      "published": "20261228T161500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Guerre en Ukraine : 70 missiles dirigés vers Kyiv ... La Russie prépare  une frappe massive dans les 48 prochaines heures  ",
+      "url": "https://www.lindependant.fr/2026/12/28/guerre-en-ukraine-70-missiles-diriges-vers-kyiv-la-russie-prepare-une-frappe-massive-dans-les-48-prochaines-heures-13722878.php",
+      "domain": "lindependant.fr",
+      "published": "20261228T161500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "7 Things Nvidia Stock Investors Should Look Forward To in 2027",
+      "url": "https://www.fool.com/investing/2026/12/28/7-things-nvidia-stock-investors-should-look-forward-to-in-2027/",
+      "domain": "fool.com",
+      "published": "20261228T161500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "有色金属ETF天弘 ( 159157 ): 天弘中证工业有色金属主题交易型开放式指数证券投资基金托管协议 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228005039.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "港股精选LOF ( 160322 ): 华夏港股通精选股票型发起式证券投资基金 （ LOF ） 托管协议 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228005043.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "华夏磐泰LOF ( 160323 ): 华夏磐泰混合型证券投资基金 （ LOF ） 托管协议 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228005041.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Smart Soil Moisture Management Boosts Cereal Crops | Wisconsin Ag Connection",
+      "url": "https://wisconsinagconnection.com/news/smart-soil-moisture-management-boosts-cereal-crops",
+      "domain": "wisconsinagconnection.com",
+      "published": "20261228T161500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Генштаб підтвердив удар по Смоленському авіазаводу – чому це підприємство важливе для ракетної промисловості РФ",
+      "url": "https://unn.ua/news/henshtab-pidtverdyv-udar-po-smolenskomu-aviazavodu-chomu-tse-pidpryiemstvo-vazhlyve-dlia-raketnoi-promyslovosti-rf",
+      "domain": "unn.ua",
+      "published": "20261228T161500Z",
+      "language": "Ukrainian",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "美军突袭古巴 ， 黄金 、 原油为何未必迎来新一轮暴涨 ？_ 期市动态 _ 期货 _ 中金在线",
+      "url": "http://futures.cnfol.com/qishidongtai/20261228/32455998.shtml",
+      "domain": "futures.cnfol.com",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "超2000条挂牌转让记录背后的阵痛 ， 银行  清淤  不良资产 _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612283966029648.html",
+      "domain": "finance.eastmoney.com",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Сили оборони вдарили по Смоленському авіазаводу - там виробляють деталі до ракет",
+      "url": "https://24tv.ua/sili-oboroni-vdarili-po-smolenskomu-aviazavodu-tam-viroblyayut_n3234597",
+      "domain": "24tv.ua",
+      "published": "20261228T161500Z",
+      "language": "Ukrainian",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "优选配置FOF - LOF ( 160326 ): 华夏优选配置股票型基金中基金 （ FOF - LOF ） 托管协议 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228005037.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "杏國新藥拚營運轉型 ！ 魚源胞外囊泡FECV - 01布局原料 、 保養品雙路商業化 ， 開拓新營收 | 魏鑫陽 | 財經",
+      "url": "https://www.storm.mg/article/11195330",
+      "domain": "storm.mg",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "让机器人有触觉 、 会蓄力 …… 这些前沿成果在成都寻找  合伙人  _ 东方财富网",
+      "url": "https://finance.eastmoney.com/a/202612283966038026.html",
+      "domain": "finance.eastmoney.com",
+      "published": "20261228T161500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "She killed two people in a school shooting . After 48 years in prison , she doesnt expect forgiveness",
+      "url": "https://www.pleasantonweekly.com/calmatters/2026/12/28/she-killed-two-people-in-a-school-shooting-after-48-years-in-prison-she-doesnt-expect-forgiveness/",
+      "domain": "pleasantonweekly.com",
+      "published": "20261228T161500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Zelensky goes ballistic as Ukraine weapons revolution is changing the geography of the war - London Business News",
+      "url": "https://londonlovesbusiness.com/zelensky-goes-ballistic-as-ukraines-weapons-revolution-is-changing-the-geography-of-the-war/",
+      "domain": "londonlovesbusiness.com",
+      "published": "20261228T161500Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "САД би могле да удвоструче царине на аутомобиле из Канаде",
+      "url": "https://www.politika.rs/scc/clanak/815241/sad-bi-mogle-da-udvostruce-carine-na-automobile-iz-kanade",
+      "domain": "politika.rs",
+      "published": "20261228T161500Z",
+      "language": "Serbian",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "趵眼｜2027 ， 济南如何  经  准起笔 ？ ",
+      "url": "https://baijiahao.baidu.com/s?id=1885831840205365080",
+      "domain": "baijiahao.baidu.com",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "2027年元旦烟花政策盘点 ： 多数城市核心区维持禁放 ， 部分批准焰火表演",
+      "url": "https://baijiahao.baidu.com/s?id=1885812135026406534",
+      "domain": "baijiahao.baidu.com",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": " 《 影迷 》 十二月份片單短評 ( 2026 ) - 玩味人生 ， 琪幻年華",
+      "url": "http://blog.udn.com/dream11124/193190392",
+      "domain": "blog.udn.com",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Bakan Göktaş Kadının Glenmesi Koordinasyon Kurulu 2 . Toplantısı  nda konuştu : ",
+      "url": "https://www.haber1.com/guncel/bakan-goktas-kadinin-guclenmesi-koordinasyon-kurulu-2-toplantisinda-konustu/",
+      "domain": "haber1.com",
+      "published": "20261228T160000Z",
+      "language": "Turkish",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "省委经济工作会议召开 - 时政",
+      "url": "http://fjnews.fjsen.com/2026-12/28/content_32306925.htm",
+      "domain": "fjnews.fjsen.com",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Bakan Işıkhan , 2027 - 2031 Ulusal İş Sağlığı ve Güvenliği Politika Belgesi Tanıtım Töreninde konuştu : ",
+      "url": "https://www.haber1.com/guncel/bakan-isikhan-2027-2031-ulusal-is-sagligi-ve-guvenligi-politika-belgesi-tanitim-toreninde-konustu/",
+      "domain": "haber1.com",
+      "published": "20261228T160000Z",
+      "language": "Turkish",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "银行ETF富国 ( 159887 ): 富国中证800银行交易型开放式指数证券投资基金托管协议 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228004880.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "EEUU atacó Cuba : Donald Trump confirmó la ofensiva y amenazó con un golpe mayor",
+      "url": "https://www.jujuyalmomento.com/estados-unidos/eeuu-ataco-cuba-donald-trump-confirmo-la-ofensiva-y-amenazo-un-golpe-mayor-n211686",
+      "domain": "jujuyalmomento.com",
+      "published": "20261228T160000Z",
+      "language": "Spanish",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "U . S . Strikes Hit Drones and Missiles Containing Iranian , Chinese , and Russian Technology",
+      "url": "https://pjmedia.com/catherinesalgado/2026/12/28/iranian-chinese-and-russian-tech-was-in-the-drones-and-missiles-us-hit-n4960842",
+      "domain": "pjmedia.com",
+      "published": "20261228T160000Z",
+      "language": "English",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "从  小散乱  到集群智造 ： 梧州宝石产业的环保突围",
+      "url": "https://baijiahao.baidu.com/s?id=1885825625775336705",
+      "domain": "baijiahao.baidu.com",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Warum greift Trump Kuba an ? Experte zerlegt Theorie zum Drohnenprogramm",
+      "url": "https://www.braunschweiger-zeitung.de/politik/article414041432/kubas-drohnenarsenal-nur-ein-vorwand-oder-gefaehrliche-realitaet.html",
+      "domain": "braunschweiger-zeitung.de",
+      "published": "20261228T160000Z",
+      "language": "German",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "World Class propune trei abonamente de fitness pentru o rutină adaptată stilului de viață",
+      "url": "https://business24.ro/fitness/abonamente-fitness-rutina-stil-viata-1680024",
+      "domain": "business24.ro",
+      "published": "20261228T160000Z",
+      "language": "Romanian",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": " 《 影迷 》 十二月份片單短評 ( 2026 ) - 玩味人生 ， 琪幻年華",
+      "url": "https://blog.udn.com/dream11124/193190392",
+      "domain": "blog.udn.com",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "النفط يحافظ على استقراره قرب 91 دولارًا للبرميل وسط تصاعد التوترات الجيوسياسية",
+      "url": "https://www.vetogate.com/5800736",
+      "domain": "vetogate.com",
+      "published": "20261228T160000Z",
+      "language": "Arabic",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "США нанесли высокоточный удар по военным объектам Кубы",
+      "url": "https://wek.ru/ssha-nanesli-vysokotochnyj-udar-po-voennym-obektam-kuby",
+      "domain": "wek.ru",
+      "published": "20261228T160000Z",
+      "language": "Russian",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "США нанесли удар по Кубе после заявления Трампа об уничтожении верфи",
+      "url": "https://wek.ru/ssha-nanesli-udar-po-kube-posle-zayavleniya-trampa-ob-unichtozhenii-verfi",
+      "domain": "wek.ru",
+      "published": "20261228T160000Z",
+      "language": "Russian",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "创业板200ETF易方达 ( 159572 ): 易方达创业板200交易型开放式指数证券投资基金更新的招募说明书 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228004907.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "从  县域名片  迈向  文旅资产   罗川宴  榕城开席 - 原创新闻",
+      "url": "http://fjnews.fjsen.com/2026-12/28/content_32306909.htm",
+      "domain": "fjnews.fjsen.com",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Trump classifica ataque a Cuba como  sucesso  e ameaça nova ao militar",
+      "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7560371-trump-classifica-ataque-a-cuba-como-sucesso-e-ameaca-nova-acao-militar.html",
+      "domain": "correiobraziliense.com.br",
+      "published": "20261228T160000Z",
+      "language": "Portuguese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Presidente cubano chama ataque dos EUA contra Cuba de  covardia  ",
+      "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7560243-presidente-cubano-chama-ataque-dos-eua-contra-cuba-de-covardia.html",
+      "domain": "correiobraziliense.com.br",
+      "published": "20261228T160000Z",
+      "language": "Portuguese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "قراءة مختلفة في نص ( دير قنسرين ) لمقداد مسعود",
+      "url": "https://www.iraqicp.com/index.php/sections/literature/70411-qra-t-mkhtlft-fy-ns-dyr-qnsryn-lmqdad-ms-wd",
+      "domain": "iraqicp.com",
+      "published": "20261228T160000Z",
+      "language": "Arabic",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "深证50ETF富国 ( 159350 ): 富国深证50交易型开放式指数证券投资基金托管协议 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228004872.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T160000Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": " [ HK ] 天齐锂业 ( 09696 ): 公告设定ALBEMARLE协议下持续关连交易2027 - 2029年度上限 - CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228004613.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T154500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "Ο Στουρνάρας ζητά πολιτική σταθερότητα και δημοσιονομική υπευθυνότητα : « Να μην επαναληφθούν τα λάθη » ",
+      "url": "https://www.epikaira.gr/o-stournaras-zita-politiki-statherotita-kai-dimosionomiki-ypefthynotita-na-min-epanalifthoun-ta-lathi/",
+      "domain": "epikaira.gr",
+      "published": "20261228T154500Z",
+      "language": "Greek",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    },
+    {
+      "source_tier": 3,
+      "status": "discovery",
+      "title": "中欧纯债LOF ( 166016 ): 中欧远见两年定期开放混合型证券投资基金托管协议 （ 修订 ）- CFi . CN 中财网",
+      "url": "http://www.cfi.net.cn/p20261228004629.html",
+      "domain": "cfi.net.cn",
+      "published": "20261228T154500Z",
+      "language": "Chinese",
+      "retrieved_at": "2026-12-28T16:46:30+00:00",
+      "reviewed": false
+    }
+  ],
   "wide_web_status": {
-    "source_tier": 3,
-    "status": "error",
-    "error": "HTTP Error 429: Too Many Requests",
-    "retrieved_at": "2026-12-21T15:30:57+00:00"
+    "status": "ok"
   }
 }
